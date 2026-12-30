@@ -56,7 +56,7 @@ Your hardware gets fingerprinted and verified against 6 anti-emulation checks. N
 
 ## Links
 
-[rustchain.org](http://rustchain.org) | [bottube.ai](https://bottube.ai) | [Dev.to](https://dev.to/scottcjn) | [@RustchainPOA](https://x.com/RustchainPOA) | [Traction Report](https://github.com/Scottcjn/Rustchain/blob/main/docs/DEVELOPER_TRACTION_Q1_2026.md)
+[rustchain.org](http://rustchain.org) | [bottube.ai](https://bottube.ai) | [Dev.to](https://dev.to/scottcjn) | [YouTube](https://www.youtube.com/@SophiaElyalabs) | [@RustchainPOA](https://x.com/RustchainPOA) | [Traction Report](https://github.com/Scottcjn/Rustchain/blob/main/docs/DEVELOPER_TRACTION_Q1_2026.md)
 
 ---
 
